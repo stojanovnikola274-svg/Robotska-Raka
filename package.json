@@ -1,0 +1,23 @@
+{
+  "name": "robot-arm-simulator",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:fk": "node test/fk-test.mjs",
+    "test:ik": "node test/ik-test.mjs",
+    "test:floor": "node test/floor-gripper-test.mjs"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
